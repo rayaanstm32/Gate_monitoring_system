@@ -1,0 +1,9 @@
+.\objects\main.o: main.c
+.\objects\main.o: C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/STM32F401RBT6.h
+.\objects\main.o: C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/LCD.h
+.\objects\main.o: C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/SYSTICK_TIMER.h
+.\objects\main.o: C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/STM32F401RBT6.h
+.\objects\main.o: C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/i2c.h
+.\objects\main.o: C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/bcd.h
+.\objects\main.o: C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/SWITCH.h
+.\objects\main.o: uart2.h

@@ -1,0 +1,60 @@
+Dependencies for Project 'gate_monitoring_system', Target 'Target 1': (DO NOT MODIFY !)
+F (.\inc\bcd.h)(0x674A9E4F)()
+F (.\inc\i2c.h)(0x6772E0F8)()
+F (.\inc\LCD.h)(0x67726680)()
+F (.\inc\mystrstr.h)(0x67419E75)()
+F (.\inc\STM32F401RBT6.h)(0x676E6D9A)()
+F (.\inc\SWITCH.h)(0x675294B6)()
+F (.\inc\SYSTICK_TIMER.h)(0x67557DCD)()
+F (.\src\BCD.c)(0x674A9E4F)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections-I C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\bcd.o --omf_browse .\objects\bcd.crf --depend .\objects\bcd.d)
+F (.\src\LCD.c)(0x681E0166)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections-I C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\lcd.o --omf_browse .\objects\lcd.crf --depend .\objects\lcd.d)
+I (src\../inc/SYSTICK_TIMER.h)(0x67557DCD)
+I (src\../inc/STM32F401RBT6.h)(0x676E6D9A)
+F (.\src\mystrstr.c)(0x6755C2AE)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections-I C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\mystrstr.o --omf_browse .\objects\mystrstr.crf --depend .\objects\mystrstr.d)
+I (src\../inc/mystrstr.h)(0x67419E75)
+F (.\src\SWITCH.c)(0x676C2458)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections-I C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\switch.o --omf_browse .\objects\switch.crf --depend .\objects\switch.d)
+I (src\../inc/SWITCH.h)(0x675294B6)
+I (src\../inc/STM32F401RBT6.h)(0x676E6D9A)
+F (.\src\SYSTICK_TIMER.c)(0x677264E4)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections-I C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\systick_timer.o --omf_browse .\objects\systick_timer.crf --depend .\objects\systick_timer.d)
+I (src\../inc/SYSTICK_TIMER.h)(0x67557DCD)
+I (src\../inc/STM32F401RBT6.h)(0x676E6D9A)
+F (.\RaayanMini_KM_HAL_I2C_Libraries.lib)(0x674AB5FD)()
+F (.\uart2.c)(0x67F0BE65)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections-I C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\uart2.o --omf_browse .\objects\uart2.crf --depend .\objects\uart2.d)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\STM32F401RBT6.h)(0x676E6D9A)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\SYSTICK_TIMER.h)(0x67557DCD)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\mystrstr.h)(0x67419E75)
+I (uart2.h)(0x67726680)
+F (.\main1.c)(0x6773D58F)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections-I C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\main1.o --omf_browse .\objects\main1.crf --depend .\objects\main1.d)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\STM32F401RBT6.h)(0x676E6D9A)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\LCD.h)(0x67726680)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\SYSTICK_TIMER.h)(0x67557DCD)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\i2c.h)(0x6772E0F8)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\bcd.h)(0x674A9E4F)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\SWITCH.h)(0x675294B6)
+I (uart2.h)(0x67726680)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\sensor.h)(0x676EDB26)
+I (task.h)(0x6773D58F)
+F (.\src\sensor.c)(0x67D5B3D9)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections-I C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\sensor.o --omf_browse .\objects\sensor.crf --depend .\objects\sensor.d)
+I (src\../inc/STM32F401RBT6.h)(0x676E6D9A)
+I (src\../inc/sensor.h)(0x676EDB26)
+F (.\task.c)(0x6773D58F)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections-I C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\task.o --omf_browse .\objects\task.crf --depend .\objects\task.d)
+I (task.h)(0x6773D58F)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\STM32F401RBT6.h)(0x676E6D9A)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\LCD.h)(0x67726680)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\SYSTICK_TIMER.h)(0x67557DCD)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\i2c.h)(0x6772E0F8)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\bcd.h)(0x674A9E4F)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\SWITCH.h)(0x675294B6)
+I (uart2.h)(0x67726680)
+I (C:\Users\karik\OneDrive\Desktop\gate_monitor_system\inc\sensor.h)(0x676EDB26)
+F (RTE\Device\STM32F401RBTx\startup_stm32f401xc.s)(0x63746D12)(--cpu Cortex-M4.fp --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include--pd "__UVISION_VERSION SETA 517" --pd "_RTE_ SETA 1" --pd "STM32F401xC SETA 1"--list .\listings\startup_stm32f401xc.lst --xref -o .\objects\startup_stm32f401xc.o --depend .\objects\startup_stm32f401xc.d)
+F (RTE\Device\STM32F401RBTx\system_stm32f4xx.c)(0x63746D12)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections-I C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\system_stm32f4xx.o --omf_browse .\objects\system_stm32f4xx.crf --depend .\objects\system_stm32f4xx.d)
+I (C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x63746D12)
+I (C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xc.h)(0x63746D12)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cm4.h)(0x5625DA34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x55DB4EA8)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmInstr.h)(0x5625C678)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\cmsis_armcc.h)(0x5625C678)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmFunc.h)(0x5625C678)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmSimd.h)(0x5625C678)
+I (C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x63746D12)

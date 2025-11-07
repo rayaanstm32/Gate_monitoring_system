@@ -1,0 +1,161 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.17.0.0
+Copyright (C) 2015 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: Praveen Karike, Kernel Masters, LIC=----
+ 
+Tool Versions:
+Toolchain:       MDK-Lite  Version: 5.17
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 1 (build 61)
+Assembler:       Armasm.exe V5.06 update 1 (build 61)
+Linker/Locator:  ArmLink.exe V5.06 update 1 (build 61)
+Library Manager: ArmAr.exe V5.06 update 1 (build 61)
+Hex Converter:   FromElf.exe V5.06 update 1 (build 61)
+CPU DLL:         SARMCM3.DLL V5.17
+Dialog DLL:      DCM.DLL V1.13.4.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V2.0.18.0
+Dialog DLL:      TCM.DLL V1.14.6.0
+ 
+<h2>Project:</h2>
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\gate_monitoring_system.uvprojx
+Project File Date:  12/30/2024
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 1 (build 61)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Rebuild target 'Target 1'
+compiling sensor.c...
+src\../inc/STM32F401RBT6.h(235): warning:  #1-D: last line of file ends without a newline
+  	
+src\../inc/sensor.h(1): warning:  #1-D: last line of file ends without a newline
+  void SENSOR_CONFIG(void);
+src\sensor.c(28): warning:  #1-D: last line of file ends without a newline
+  }
+src\sensor.c: 3 warnings, 0 errors
+compiling BCD.c...
+compiling SYSTICK_TIMER.c...
+src\../inc/STM32F401RBT6.h(235): warning:  #1-D: last line of file ends without a newline
+  	
+src\../inc/SYSTICK_TIMER.h(9): warning:  #1-D: last line of file ends without a newline
+  void KM_mdelay(int n);	 
+src\SYSTICK_TIMER.c(114): warning:  #1-D: last line of file ends without a newline
+  	 }
+src\SYSTICK_TIMER.c: 3 warnings, 0 errors
+compiling SWITCH.c...
+src\../inc/SWITCH.h(1): warning:  #1-D: last line of file ends without a newline
+  void SW_CONFIG(void);
+src\../inc/STM32F401RBT6.h(235): warning:  #1-D: last line of file ends without a newline
+  	
+src\SWITCH.c: 2 warnings, 0 errors
+compiling main1.c...
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/STM32F401RBT6.h(235): warning:  #1-D: last line of file ends without a newline
+  	
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/LCD.h(10): warning:  #1-D: last line of file ends without a newline
+   
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/STM32F401RBT6.h(235): warning:  #1-D: last line of file ends without a newline
+  	
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/SYSTICK_TIMER.h(9): warning:  #1-D: last line of file ends without a newline
+  void KM_mdelay(int n);	 
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/bcd.h(2): warning:  #1-D: last line of file ends without a newline
+  int DECIMAL_BCD(unsigned int decimal);
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/SWITCH.h(1): warning:  #1-D: last line of file ends without a newline
+  void SW_CONFIG(void);
+uart2.h(6): warning:  #1-D: last line of file ends without a newline
+  char usart_inchar(void);
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/sensor.h(1): warning:  #1-D: last line of file ends without a newline
+  void SENSOR_CONFIG(void);
+main1.c(124): warning:  #1-D: last line of file ends without a newline
+  		 
+main1.c: 9 warnings, 0 errors
+compiling uart2.c...
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/STM32F401RBT6.h(235): warning:  #1-D: last line of file ends without a newline
+  	
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/STM32F401RBT6.h(235): warning:  #1-D: last line of file ends without a newline
+  	
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/SYSTICK_TIMER.h(9): warning:  #1-D: last line of file ends without a newline
+  void KM_mdelay(int n);	 
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/mystrstr.h(1): warning:  #1-D: last line of file ends without a newline
+  int  mystrstr(char str[],char sub[]);
+uart2.h(6): warning:  #1-D: last line of file ends without a newline
+  char usart_inchar(void);
+uart2.c: 5 warnings, 0 errors
+compiling LCD.c...
+src\../inc/STM32F401RBT6.h(235): warning:  #1-D: last line of file ends without a newline
+  	
+src\../inc/SYSTICK_TIMER.h(9): warning:  #1-D: last line of file ends without a newline
+  void KM_mdelay(int n);	 
+src\LCD.c: 2 warnings, 0 errors
+compiling mystrstr.c...
+src\../inc/mystrstr.h(1): warning:  #1-D: last line of file ends without a newline
+  int  mystrstr(char str[],char sub[]);
+src\mystrstr.c(61): warning:  #1-D: last line of file ends without a newline
+  }
+src\mystrstr.c: 2 warnings, 0 errors
+compiling task.c...
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/STM32F401RBT6.h(235): warning:  #1-D: last line of file ends without a newline
+  	
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/LCD.h(10): warning:  #1-D: last line of file ends without a newline
+   
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/STM32F401RBT6.h(235): warning:  #1-D: last line of file ends without a newline
+  	
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/SYSTICK_TIMER.h(9): warning:  #1-D: last line of file ends without a newline
+  void KM_mdelay(int n);	 
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/bcd.h(2): warning:  #1-D: last line of file ends without a newline
+  int DECIMAL_BCD(unsigned int decimal);
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/SWITCH.h(1): warning:  #1-D: last line of file ends without a newline
+  void SW_CONFIG(void);
+uart2.h(6): warning:  #1-D: last line of file ends without a newline
+  char usart_inchar(void);
+C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE\../inc/sensor.h(1): warning:  #1-D: last line of file ends without a newline
+  void SENSOR_CONFIG(void);
+task.c(210): warning:  #177-D: variable "str" was declared but never referenced
+  					unsigned char str[100];
+task.c(211): warning:  #177-D: variable "j" was declared but never referenced
+              int i, j = 0;
+task.c(722): warning:  #177-D: variable "j" was declared but never referenced
+  						int j=1;
+task.c(723): warning:  #177-D: variable "str" was declared but never referenced
+  						unsigned char str[100];
+task.c: 12 warnings, 0 errors
+assembling startup_stm32f401xc.s...
+compiling system_stm32f4xx.c...
+linking...
+Program Size: Code=6912 RO-data=436 RW-data=48 ZI-data=2032  
+".\Objects\gate_monitoring_system.axf" - 0 Error(s), 38 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.4.5.0.pack
+                ARM::CMSIS:CORE:4.3.0
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 4.3.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.2.17.1.pack
+                Keil::Device:Startup:2.6.3
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+   * Component: Startup Version: 2.6.3
+
+<h2>Collection of Component include folders:</h2>
+  C:\Users\karik\OneDrive\Desktop\gate_monitor_system\RTE
+  C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include
+  C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:4.3.0
+
+   * Component: Keil::Device:Startup:2.6.3
+      Source file:   MDK\Device\Source\ARM\STM32F401xx_OPT.s
+      Source file:   MDK\Device\Source\ARM\STM32F4xx_OTP.s
+      Include file:  Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h
+      Source file:   Drivers\CMSIS\Device\ST\STM32F4xx\Source\Templates\arm\startup_stm32f401xc.s
+      Source file:   Drivers\CMSIS\Device\ST\STM32F4xx\Source\Templates\system_stm32f4xx.c
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

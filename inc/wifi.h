@@ -1,0 +1,11 @@
+int wifi_ok_Response(void);
+void clear_buffer();
+void USART6_INIT();
+void USART6_OutChar(unsigned char data);
+void USART6_Outstr( char str[]);
+void USART6_Outstr( char str[]);
+int wifi_ok_Response1();
+int send_data();
+void wifi_init();
+void TCP_CONNECT(void);
+char usart_inchar(void);

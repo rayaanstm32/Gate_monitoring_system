@@ -1,0 +1,1 @@
+int  mystrstr(char str[],char sub[]);

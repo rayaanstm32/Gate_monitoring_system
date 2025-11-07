@@ -1,0 +1,1 @@
+void SENSOR_CONFIG(void);
